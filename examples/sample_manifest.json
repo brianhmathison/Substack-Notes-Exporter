@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "exporter_version": "2.0.0",
+  "note_id": "123456",
+  "author_handle": "example-author",
+  "author_id": "456",
+  "published_utc": "2026-12-23T18:30:00Z",
+  "published_local": "2026-12-23",
+  "first_archived_utc": "2026-12-24T15:00:00Z",
+  "source_url": "https://substack.com/@example-author/note/c-123456",
+  "source_url_status": "constructed_unverified",
+  "markdown_status": "added",
+  "body_format": "plain_text",
+  "format_warnings": [],
+  "attachments": []
+}

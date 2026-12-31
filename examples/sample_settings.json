@@ -1,0 +1,9 @@
+{
+  "profile": "https://substack.com/@yourhandle",
+  "start": "all",
+  "end": "all",
+  "limit": "2",
+  "photos": "n",
+  "output": "Notes-Test",
+  "zone": "America/Los_Angeles"
+}

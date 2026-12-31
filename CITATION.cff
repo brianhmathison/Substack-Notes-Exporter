@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the version and repository commit used."
+title: "Substack Notes Exporter: A Provenance-Aware Archival Utility"
+type: software
+authors:
+  - family-names: Mathison
+    given-names: Brian H.
+version: "2.0.0"
+abstract: "An experimental Julia utility for archiving publicly available Substack Notes as Markdown, JSON, optional images, and provenance records."
+keywords:
+  - Julia
+  - Substack
+  - Markdown
+  - data provenance
+  - digital archiving
+  - reproducibility
